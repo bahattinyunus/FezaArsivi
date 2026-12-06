@@ -125,3 +125,7 @@ Bahattin Yunus'un vizyonu, Türkiye'nin uzay ve havacılık alanındaki başarı
 <p align="center">
   <i>"Gelecek, onu bugünden tasarlayanlarındır."</i>
 </p>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
